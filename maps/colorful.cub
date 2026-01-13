@@ -1,0 +1,14 @@
+NO ./textures/last-choice.xpm
+SO ./textures/last-choice.xpm
+WE ./textures/last-choice.xpm
+EA ./textures/last-choice.xpm
+
+F 220,100,0
+C 225,30,0
+
+11111111
+10000001
+10101001
+10100001
+1100W001
+11111111
